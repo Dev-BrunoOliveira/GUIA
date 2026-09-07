@@ -20,7 +20,7 @@ export const ProfileCard: React.FC = () => {
 
         <h2>Bruno Oliveira</h2>
         <p className="description">
-          Acompanhe meu estilo de vida, novidades gastronômicas e mais recomendações exclusivas de lugares incríveis para visitar em São Paulo!
+          Acompanhe meu estilo de vida, novidades gastronômicas e mais recomendações exclusivas de lugares incríveis para visitar no Brasil
         </p>
 
         <div className="card-divider" />
