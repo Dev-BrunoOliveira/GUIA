@@ -194,8 +194,7 @@ export default function App() {
             Meu Guia de <em>Restaurantes</em>
           </h1>
           <p>
-            Recomendações pessoais de experiências gastronômicas incríveis em
-            São Paulo.
+            Recomendações pessoais de experiências gastronômicas incríveis!
           </p>
         </div>
       </header>

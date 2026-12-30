@@ -77,19 +77,49 @@ export const restaurantsData: Restaurant[] = [
     features: ['Comida Síria Autêntica', 'Rápido & Saboroso', 'Preço Acessível']
   },
   {
-    id: 'santo-mar',
-    name: 'Santo Mar',
-    category: 'Frutos do Mar',
+    id: 'cana',
+    name: 'Cana',
+    category: 'Cachaçaria',
+    rating: 4.9,
+    priceRange: '$$',
+    neighborhood: 'São Paulo',
+    image: './IMG/CANA/cana.jpg',
+    address: 'Rua General Jardim, 415, São Paulo - SP',
+    googleMapsUrl: 'https://maps.google.com/?q=Cana+Rua+General+Jardim+415+São+Paulo',
+    description: 'Especializada em cachaças artesanais e drinks criativos. O ambiente é acolhedor e perfeito para encontros com amigos.',
+    instagramUrl: 'https://www.instagram.com/cana.sp/',
+    highlights: ['Bebidas com Cana e Rapadura', 'Sanduíche de Camarão', 'Drinks Criativos'],
+    features: ['Cachaçaria', 'Ambiente Acolhedor', 'São Paulo SP']
+  },
+  {
+    id: 'wanderlust',
+    name: 'Wanderlust',
+    category: 'Jantar & Drinks',
     rating: 4.7,
     priceRange: '$$$',
-    neighborhood: 'Tatuapé',
-    image: './IMG/SANTO MAR/carangueijo.jpg',
-    address: 'R. Francisco Marengo, 773 - Tatuapé, São Paulo - SP',
-    googleMapsUrl: 'https://maps.google.com/?q=Santo+Mar+Restaurante+Rua+Francisco+Marengo+773+Tatuapé',
-    description: 'Destaque para o prato de caranguejo fresco e os drinks bem elaborados. O ambiente com música ao vivo é perfeito para um encontro.',
-    instagramUrl: 'https://www.instagram.com/santomarestaurante/',
-    highlights: ['Caranguejo Fresco', 'Moqueca de Peixe', 'Drinks Especiais'],
+    neighborhood: 'São Paulo',
+    image: './IMG/WANDERLUST/risoto.jpg',
+    address: 'Rua da Consolação 204, São Paulo, Brazil',
+    googleMapsUrl: 'https://www.google.com/maps/place/Wanderlust+Bar+%26+Restaurante/@-23.5476034,-46.6457156,17z/data=!3m2!4b1!5s0x94ce584dc75e7323:0xa8d0cc1a0aa44fda!4m6!3m5!1s0x94ce59d015c52925:0x68554f9e073a7e0c!8m2!3d-23.5476083!4d-46.6431407!16s%2Fg%2F11gn22g7pm?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
+    description: 'Destaque para o risoto de parmesão com medalhões e os drinks bem elaborados. O ambiente com música ao vivo é perfeito para um encontro.',
+    instagramUrl: 'https://www.instagram.com/wanderlustbar.sp/',
+    highlights: ['Risoto de Parmesão', 'Drinks Especiais'],
     features: ['Música ao Vivo', 'Ambiente Romântico', 'Carta de Cocktails']
+  },
+  {
+    id: 'merenda-da-cidade',
+    name: 'Merenda da Cidade',
+    category: 'Comida Brasileira',
+    rating: 4.8,
+    priceRange: '$',
+    neighborhood: 'São Paulo',
+    image: './IMG/MERENDADACIDADE/feijoada.jpg',
+    address: 'R. Epitácio Pessoa, 98, Centro, SP.',
+    googleMapsUrl: 'https://maps.google.com/?q=Merenda+da+Cidade+R.+Epitácio+Pessoa+98+Centro+São+Paulo',
+    description: 'A experiência de comer merenda na escola, porém em um restaurante com comida brasileira de qualidade. Destaque para a feijoada e o tartar de banana da terra.',
+    instagramUrl: 'https://www.instagram.com/merendadacidade/',
+    highlights: ['Feijoada', 'Tartar de Banana da Terra'],
+    features: ['Tradição Brasileira', 'Ambiente Acolhedor', 'Comida de Qualidade']
   },
   {
     id: 'cultura-de-minas',
@@ -182,6 +212,21 @@ export const restaurantsData: Restaurant[] = [
     features: ['Super Acessível', 'Pratos Generosos', 'Tradição Chinesa']
   },
   {
+    id: 'santo-mar',
+    name: 'Santo Mar',
+    category: 'Frutos do Mar',
+    rating: 4.7,
+    priceRange: '$$$',
+    neighborhood: 'Tatuapé',
+    image: './IMG/SANTO MAR/carangueijo.jpg',
+    address: 'R. Francisco Marengo, 773 - Tatuapé, São Paulo - SP',
+    googleMapsUrl: 'https://maps.google.com/?q=Santo+Mar+Restaurante+Rua+Francisco+Marengo+773+Tatuapé',
+    description: 'Destaque para o prato de caranguejo fresco e os drinks bem elaborados. O ambiente com música ao vivo é perfeito para um encontro.',
+    instagramUrl: 'https://www.instagram.com/santomarestaurante/',
+    highlights: ['Caranguejo Fresco', 'Moqueca de Peixe', 'Drinks Especiais'],
+    features: ['Música ao Vivo', 'Ambiente Romântico', 'Carta de Cocktails']
+  },
+  {
     id: 'pecatto',
     name: 'Pecatto',
     category: 'Culinária Italiana',
@@ -255,5 +300,6 @@ export const restaurantsData: Restaurant[] = [
     instagramUrl: 'https://www.instagram.com/chicharronbr/',
     highlights: ['Hamburguer Especial', 'Sanduíche de Chicharrón', 'Ceviche Peruano'],
     features: ['Culinária Peruana', 'Ambiente Intimista', 'Bota Fogo RJ']
-  }
+  },
+  
 ];
