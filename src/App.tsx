@@ -185,7 +185,7 @@ export default function App() {
 
       <header className="hero">
         <div className="hero-top-bar">
-          <span className="hero-eyebrow">Gastronomia em SP</span>
+          <span className="hero-eyebrow">Não sabe aonde comer?</span>
           <ThemeToggle theme={theme} onToggle={toggleTheme} />
         </div>
 
@@ -194,7 +194,7 @@ export default function App() {
             Meu Guia de <em>Restaurantes</em>
           </h1>
           <p>
-            Recomendações pessoais de experiências gastronômicas incríveis!
+            Recomendações pessoais de experiências incríveis!
           </p>
         </div>
       </header>

@@ -81,7 +81,7 @@ export const restaurantsData: Restaurant[] = [
     name: 'Cana',
     category: 'Cachaçaria',
     rating: 4.9,
-    priceRange: '$$',
+    priceRange: '$$$',
     neighborhood: 'São Paulo',
     image: './IMG/CANA/cana.jpg',
     address: 'Rua General Jardim, 415, São Paulo - SP',
